@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nákup Tokenů – Elaria</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #1c002e, #0a0014);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      color: #ff3f9c;
+    }
+    .token-box {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 400px;
+      margin: 30px auto;
+    }
+    .token-option {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid #ff3f9c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255, 63, 156, 0.2);
+    }
+    .token-option h2 {
+      margin: 0;
+      font-size: 1.4em;
+    }
+    .token-option p {
+      margin: 5px 0 15px;
+      color: #ccc;
+    }
+    .btn {
+      background-color: #ff3f9c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .btn:hover {
+      background-color: #ff1f85;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <h1>💎 Zakoupit Tokeny</h1>
+  <div class="token-box">
+    <div class="token-option">
+      <h2>100 Tokenů</h2>
+      <p>400 Kč • přístup k AI, obrázkům, galerii</p>
+      <button class="btn">Zaplatit přes MetaMask</button>
+    </div>
+    <div class="token-option">
+      <h2>250 Tokenů</h2>
+      <p>800 Kč • zvýhodněný balíček</p>
+      <button class="btn">Zaplatit přes MetaMask</button>
+    </div>
+    <div class="token-option">
+      <h2>500 Tokenů</h2>
+      <p>1400 Kč • nejlepší volba</p>
+      <button class="btn">Zaplatit přes MetaMask</button>
+    </div>
+  </div>
+  <footer>
+    Platby jsou zpracovány pomocí kryptopeněženky MetaMask.<br />
+    Zakoupené tokeny jsou připsány automaticky.
+  </footer>
+</body>
+</html>

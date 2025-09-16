@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generátor Elaria</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(150deg, #1a002e, #0a0014);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #ff3f9c;
+      margin-bottom: 30px;
+    }
+    textarea {
+      width: 90%;
+      max-width: 500px;
+      height: 100px;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      font-size: 16px;
+    }
+    .btn {
+      margin-top: 20px;
+      background-color: #ff3f9c;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background-color: #ff1f85;
+    }
+    .output {
+      margin-top: 40px;
+    }
+    .output img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255, 63, 156, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>🎨 AI Generátor obrázků</h1>
+  <p>Zadej popis scény nebo dívky, kterou chceš vytvořit:</p>
+  <textarea placeholder="Např. Elegantní blondýna v nočním klubu..."></textarea><br>
+  <button class="btn">Vygenerovat za 50 tokenů</button>
+
+  <div class="output">
+    <p><i>Vygenerovaný obrázek se zobrazí zde...</i></p>
+    <!-- <img src="img/generated_sample.jpg" alt="Generated image"> -->
+  </div>
+</body>
+</html>
